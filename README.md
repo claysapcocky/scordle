@@ -7,3 +7,7 @@ A standalone daily word gauntlet. Start with ten shared guesses, solve a five-le
 Open `index.html` in a modern browser, or serve the `scordle` folder as a static website. No build step or package installation is needed. Physical keyboard input supports A–Z, Enter, and Backspace; the on-screen keyboard also works.
 
 Today's run and personal best are saved in browser storage. Progress stays on the device and browser where you play.
+
+## Word list
+
+Guesses are checked against a bundled set of 6,500+ five-letter entries generated from the US SCOWL spelling list. The answer pool remains separately curated. The list's copyright and permission notice is in [WORDLIST-LICENSE.txt](WORDLIST-LICENSE.txt); source: [en-wl/wordlist-diff](https://github.com/en-wl/wordlist-diff), release `rel-2026.02.25`.
