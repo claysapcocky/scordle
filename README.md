@@ -8,6 +8,10 @@ Open `index.html` in a modern browser, or serve the `scordle` folder as a static
 
 Today's run and personal best are saved in browser storage. Progress stays on the device and browser where you play.
 
+## Linkup
+
+Open `linkup.html` from the Scordle home page to play Linkup, an original word-grouping game. Find four groups of four words. The 10-strike gauntlet carries remaining strikes into each new board; Unlimited mode keeps serving new boards without a strike cap. Game modes save separately in browser storage.
+
 ## Word list
 
 Guesses are checked against a bundled set of 6,500+ five-letter entries generated from the US SCOWL spelling list. The answer pool remains separately curated. The list's copyright and permission notice is in [WORDLIST-LICENSE.txt](WORDLIST-LICENSE.txt); source: [en-wl/wordlist-diff](https://github.com/en-wl/wordlist-diff), release `rel-2026.02.25`.
